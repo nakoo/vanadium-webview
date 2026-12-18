@@ -1,3 +1,7 @@
+## [159.0.8154.112.0] - 2026-12-18
+- Updated Vanadium WebView to **159.0.8154.112.0** (versionCode: `815411204`).
+- Upstream prebuilt from [GrapheneOS Vanadium](https://gitlab.com/grapheneos/platform_external_vanadium).
+
 ## [159.0.8154.107.0] - 2026-12-17
 - Updated Vanadium WebView to **159.0.8154.107.0** (versionCode: `815410704`).
 - Upstream prebuilt from [GrapheneOS Vanadium](https://gitlab.com/grapheneos/platform_external_vanadium).
